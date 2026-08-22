@@ -1,0 +1,5 @@
+config,conv_blocks,base_filters,batchnorm,params,test_accuracy,test_loss,train_time_sec,inference_latency_ms
+2blocks_nobn,2,60,False,1098023,0.9611,0.1185,411.9,11.648
+2blocks_bn,2,60,True,1100743,0.9563,0.1433,534.3,7.537
+3blocks_bn,3,60,True,275527,0.9403,0.1815,482.3,3.469
+4blocks_bn,4,32,True,99371,0.8206,0.5087,212.4,4.015

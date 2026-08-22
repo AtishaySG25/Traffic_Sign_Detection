@@ -1,0 +1,7 @@
+Suggested order
+
+1. New standalone repo + cleanup (paths, deprecated API calls, README skeleton) — low effort, immediate credibility.
+2. Retrain with transfer learning + proper metrics/confusion matrix.
+3. Build the Gradio/Streamlit live webcam+upload app locally.
+4. Deploy to HF Spaces, get the public URL, record a demo GIF for the README.
+5. (Stretch) Add detection stage for real bounding boxes; Grad-CAM; CI.
