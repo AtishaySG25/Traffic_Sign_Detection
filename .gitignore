@@ -2,3 +2,4 @@ myData/
 __pycache__/
 *.pyc
 model_trained.p
+.venv/
